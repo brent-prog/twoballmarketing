@@ -17,7 +17,7 @@ export default function HomePage() {
             <div className="hero-copy">
               <p className="eyebrow">THE GAME HIDING IN YOUR DARTBOARD</p>
               <h1>
-                <span className="hero-line hero-line-ivory" style={{ fontSize: "clamp(38px, 5.2vw, 76px)", lineHeight: 1.05 }}>The best round of golf you’ve ever played <span className="hero-line-red">without a club in your hands.</span></span>
+                <span className="hero-line hero-line-ivory" style={{ fontSize: "clamp(38px, 5.2vw, 76px)", lineHeight: 1.05 }}>The best round of <span className="hero-line-red">GOLF</span> you’ve ever played <span className="hero-line-red">without a club in your hands.</span></span>
               </h1>
               <p className="lede">18 holes. Two darts per hole. Lowest score wins.</p>
               <div className="cta-row">
