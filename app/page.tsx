@@ -121,7 +121,7 @@ export default function HomePage() {
               <p className="eyebrow dark">QUICK ANSWERS</p>
               <h2>WHAT IS<br />TWOBALL DARTS?</h2>
               <p className="section-intro dark-copy">
-                TwoBall Darts is a golf-style darts game played on a standard dartboard. Play numbers 1 through 18 as holes, throw exactly two darts per hole, and finish with the lowest score.
+                TwoBall Darts is golf played on a dartboard instead of a golf course. Grab your buddies, play 18 holes and throw two darts per hole. Lowest score wins.
               </p>
             </div>
 
