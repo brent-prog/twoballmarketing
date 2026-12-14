@@ -45,10 +45,10 @@ export function Footer() {
             aria-label="Visit Keep Fun Simple"
           >
             <AssetImage
-              src="/brand/keepfunsimple-logo-white.svg"
+              src="/brand/KFS_circular_dark_Bone.svg"
               alt="Keep Fun Simple"
-              width={1129}
-              height={1026}
+              width={1254}
+              height={1254}
               className="footer-kfs-logo"
               fallback={<strong>Keep Fun Simple</strong>}
             />
