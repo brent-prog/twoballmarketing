@@ -34,7 +34,7 @@ const sections = [
   ],
   [
     "Children",
-    "Children should use TwoBall with appropriate adult supervision. A parent or guardian may contact us about personal information submitted by a child."
+    "Children should use TwoBall with appropriate adult supervision. Parents and guardians should turn off swearing in the game options before children play. A parent or guardian may contact us about personal information submitted by a child."
   ],
   [
     "Contact and changes",
