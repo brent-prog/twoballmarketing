@@ -14,7 +14,7 @@ const sections = [
   ],
   [
     "Fair and safe play",
-    "Use darts and dartboards safely, follow equipment instructions, keep the throwing area clear and supervise children appropriately. You are responsible for your physical playing environment. Do not misuse the service, interfere with its operation, harass players or attempt unauthorized access."
+    "Use darts and dartboards safely, follow equipment instructions, keep the throwing area clear and supervise children appropriately. Parents and guardians should turn off swearing in the game options before children play. You are responsible for your physical playing environment. Do not misuse the service, interfere with its operation, harass players or attempt unauthorized access."
   ],
   [
     "Your content and privacy",
