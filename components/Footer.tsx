@@ -57,6 +57,7 @@ export function Footer() {
 
         <div className="footer-meta">
           <a href="mailto:info@twoballdarts.com">Contact / Feedback</a>
+          <p style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "inherit" }}><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a></p>
           <p>© 2026 TwoBall Darts. All rights reserved.</p>
         </div>
       </div>
