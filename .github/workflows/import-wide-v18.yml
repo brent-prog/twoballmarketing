@@ -1,0 +1,26 @@
+name: Import verified TwoBall commercial
+on:
+  push:
+    branches: [media/import-wide-v18]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2db5cea962c2c84cd37190d7883e27fbc11d47d9
+      - name: Verify and store commercial and poster
+        run: |
+          set -eu
+          mkdir -p public/media
+          cd public/media
+          curl -fsS --retry 2 'https://sb-17qa6cvv49wt.vercel.run/TwoBall-Wide-v18.mp4' -o TwoBall-Wide-v18.mp4
+          curl -fsS --retry 2 'https://sb-17qa6cvv49wt.vercel.run/twoball-v18.jpg' -o twoball-v18.jpg
+          echo '12947babb4efb4526433d5c643760d0a32953a9da9aee7a6cf3a7285123dc679  TwoBall-Wide-v18.mp4' | sha256sum -c -
+          echo '79e56b6951bc77d4e8126eb2b560c76a68a3d26fd5e3a7575a8ed974f48263fd  twoball-v18.jpg' | sha256sum -c -
+          git add -f TwoBall-Wide-v18.mp4 twoball-v18.jpg
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add verified TwoBall V18 widescreen master and poster'
+          git push origin HEAD:refs/heads/media/wide-v18
