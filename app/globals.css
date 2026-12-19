@@ -552,3 +552,19 @@ h2 {
   .rules-list li { min-height: auto; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+
+.hero-commercial {
+  display: block;
+  width: min(100%, 580px);
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #010d0a;
+  border-radius: 9px;
+  box-shadow: 0 0 0 1px rgba(208,169,72,.45), 0 16px 44px rgba(0,0,0,.28);
+}
+.hero-commercial:focus-visible { outline: 3px solid #ffd260; outline-offset: 4px; }
+.hero-visual:has(.hero-commercial) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.hero-commercial + .hero-stats { width: min(100%, 580px); }

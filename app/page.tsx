@@ -27,15 +27,19 @@ export default function HomePage() {
             </div>
 
             <div className="hero-visual">
-              <AssetImage
-                src="/brand/twoball-approved-symbol.svg"
-                alt="TwoBall Darts symbol"
-                width={512}
-                height={512}
-                className="hero-badge"
-                priority
-                fallback={<strong className="hero-logo-fallback">TwoBall Darts</strong>}
-              />
+              <video
+                className="hero-commercial"
+                controls
+                playsInline
+                preload="metadata"
+                width={1920}
+                height={1080}
+                poster="/media/twoball-v18.jpg"
+                aria-label="Watch TwoBall Darts in 30 seconds"
+              >
+                <source src="/media/TwoBall-Wide-v18.mp4" type="video/mp4" />
+                <a href="/media/TwoBall-Wide-v18.mp4">Watch the TwoBall Darts commercial</a>
+              </video>
 
               <div className="hero-stats" aria-label="Game format">
                 <div><strong>18</strong><span>HOLES</span></div>
